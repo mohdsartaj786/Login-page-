@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:350px;
+    padding:40px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.input-group input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-bottom:2px solid #ccc;
+    outline:none;
+}
+
+.input-group label{
+    position:absolute;
+    top:10px;
+    left:0;
+    transition:0.3s;
+    color:#888;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label{
+    top:-15px;
+    font-size:12px;
+    color:#764ba2;
+}
+
+.toggle{
+    position:absolute;
+    right:0;
+    top:10px;
+    cursor:pointer;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#764ba2;
+    color:#fff;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#667eea;
+}
+
+.error{
+    font-size:12px;
+    color:red;
+}
